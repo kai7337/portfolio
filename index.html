@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+
+<!--
+WRITTEN BY: Yong Hwa Choi
+EMAIL: yonghc3@uci.edu
+-->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Yong Hwa Choi">
+  <meta name="description" content="Portfolio.">
+  <title>Yong Hwa Choi | Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Yong Hwa Choi</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero">
+      <div class="hero-text">
+        <h1>WHO AM I?</h1>
+        <p>
+          Product-Minded CS @UC Irvine | Founder of UKAL | Aspiring PM/TPM | People & Strategy Driven
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="projects.html">View Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img class="profile" src="img/profile.jpg" alt="Portrait photo of Yong Hwa Choi">
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Front-End Development & UI Implementation</h3>
+          <p>Implementing user-facing features and collaborating with designers to ensure usability and consistency.</p>
+        </div>
+        <div class="card">
+          <h3>Product Strategy & Product Thinking</h3>
+          <p>Defining problems, understanding user needs, prioritizing features, and shaping product direction.</p>
+        </div>
+        <div class="card">
+          <h3>Cross-Functional Collaboration</h3>
+          <p>Working closely with engineers, designers, and business stakeholders to align goals and execution.</p>
+        </div>
+        <div class="card">
+          <h3>Software Development Fundamentals</h3>
+          <p>Strong understanding of web and SaaS architectures, with the ability to make informed product decisions alongside engineers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card project">
+          <img src="img/project-1.jpg" alt="Screenshot of Project One">
+            <h3>CCFactory Website</h3>
+            <p>Designed the UI and responsive layout in Framer, prioritizing usability and clear information hierarchy.</p>
+            <ul>
+              <li>Designed the overall UI and visual details.</li>
+              <li>Implemented responsive and accessible layouts.</li>
+            </ul>
+            <p class="links">
+              <a class="btn" href="https://www.ccfactory.co.kr/" target="_blank" rel="noopener">Link to Site</a>
+            </p>
+        </article>
+
+        <article class="card project">
+          <img src="" alt="Screenshot of Project Two">
+            <h3>Project Two</h3>
+            <p>To be added</p>
+            <ul>
+              <li>To be added</li>
+              <li>To be added</li>
+            </ul>
+            <p class="links">
+              <!-- <a class="btn" href="" target="_blank" rel="noopener">Link to Site</a> -->
+            </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Advanced feature: Contact form (with labels for accessibility) -->
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p class="muted">Send me a message using the form below.</p>
+
+      <form id="contact-form" action="#" method="post">
+        <div class="form-grid">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <div class="full">
+            <button class="btn primary" type="submit">Send</button>
+          </div>
+        </div>
+        <p id="form-status" class="tiny muted" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Yong Hwa Choi</p>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById("contact-form");
+    const status = document.getElementById("form-status");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); //prevent actual form submission(currently does nothing)
+
+      status.textContent = "Sent! Thank you for reaching out :)";
+      form.reset();
+
+      setTimeout(function () {
+        status.textContent = "";
+        status.style.display = "none";
+      }, 10000);
+    });
+</script>
+
+</body>
+</html>
